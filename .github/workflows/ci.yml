@@ -28,3 +28,6 @@ jobs:
       - run: pnpm run check-types
       - name: Test in Chromium, WebKit and Firefox
         run: pnpm test
+
+  lockfiles:
+    uses: ourostack/.github/.github/workflows/lockfiles-reusable.yml@main
